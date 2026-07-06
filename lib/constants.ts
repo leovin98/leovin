@@ -54,7 +54,7 @@ export const workItems = [
   {
     title: "Software Engineer",
     company: "Posable",
-    duration: "Mar 22 - Mar 25",
+    duration: "Mar 22 - Mar 26",
   },
   {
     title: "Web Developer",
